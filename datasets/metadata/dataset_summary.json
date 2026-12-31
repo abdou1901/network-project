@@ -1,0 +1,75 @@
+{
+  "official_training_file": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/Dataset/UNSW_NB15_training-set.csv",
+  "official_testing_file": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/Dataset/UNSW_NB15_testing-set.csv",
+  "training_shape": [
+    82332,
+    45
+  ],
+  "testing_shape": [
+    175341,
+    45
+  ],
+  "target": "label",
+  "target_mapping": {
+    "0": "Normal",
+    "1": "Attack"
+  },
+  "excluded_features": {
+    "id": "record identifier",
+    "attack_cat": "target-adjacent category; excluded for binary label leakage/overlap",
+    "label": "prediction target"
+  },
+  "categorical_features": [
+    "proto",
+    "service",
+    "state"
+  ],
+  "numerical_features": [
+    "dur",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sttl",
+    "dttl",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_state_ttl",
+    "ct_dst_ltm",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "ct_src_ltm",
+    "ct_srv_dst",
+    "is_sm_ips_ports"
+  ],
+  "raw_csv_files": [
+    "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/Dataset/UNSW-NB15_1.csv",
+    "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/Dataset/UNSW-NB15_2.csv",
+    "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/Dataset/UNSW-NB15_3.csv",
+    "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/Dataset/UNSW-NB15_4.csv"
+  ],
+  "raw_files_warning": "Raw UNSW-NB15_1.csv through _4.csv do not have the official 45-column header and must not be combined without a separately defined schema."
+}

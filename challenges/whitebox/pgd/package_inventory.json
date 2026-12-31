@@ -1,0 +1,20 @@
+{
+  "zip": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/challenge_zips/pgd.zip",
+  "contents": [
+    "README.md",
+    "development_samples.csv",
+    "evaluation.py",
+    "experiment_config.json",
+    "feature_schema.json",
+    "metadata/logistic_regression.json",
+    "metadata/multilayer_perceptron.json",
+    "methodology_template.md",
+    "metrics.py",
+    "models/logistic_regression.joblib",
+    "models/multilayer_perceptron.joblib",
+    "package_inventory.json",
+    "requirements.txt",
+    "results_template.csv",
+    "starter.py"
+  ]
+}

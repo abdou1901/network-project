@@ -1,0 +1,26 @@
+{
+  "zip": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/challenge_zips/feature_corruption.zip",
+  "contents": [
+    "README.md",
+    "development_samples.csv",
+    "evaluation.py",
+    "experiment_config.json",
+    "feature_schema.json",
+    "metadata/decision_tree.json",
+    "metadata/logistic_regression.json",
+    "metadata/multilayer_perceptron.json",
+    "metadata/random_forest.json",
+    "metadata/xgboost.json",
+    "methodology_template.md",
+    "metrics.py",
+    "models/decision_tree.joblib",
+    "models/logistic_regression.joblib",
+    "models/multilayer_perceptron.joblib",
+    "models/random_forest.joblib",
+    "models/xgboost.joblib",
+    "package_inventory.json",
+    "requirements.txt",
+    "results_template.csv",
+    "starter.py"
+  ]
+}

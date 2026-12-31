@@ -1,0 +1,37 @@
+{
+  "random_seed": 42,
+  "selection_criterion": "validation macro-F1",
+  "selected": [
+    {
+      "model": "xgboost",
+      "artifact": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/models/xgboost.joblib",
+      "metadata": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/metadata/xgboost.json",
+      "validation_macro_f1": 0.9772067766571911
+    },
+    {
+      "model": "random_forest",
+      "artifact": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/models/random_forest.joblib",
+      "metadata": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/metadata/random_forest.json",
+      "validation_macro_f1": 0.9700444578195571
+    },
+    {
+      "model": "multilayer_perceptron",
+      "artifact": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/models/multilayer_perceptron.joblib",
+      "metadata": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/metadata/multilayer_perceptron.json",
+      "validation_macro_f1": 0.9626509289892776
+    },
+    {
+      "model": "decision_tree",
+      "artifact": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/models/decision_tree.joblib",
+      "metadata": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/metadata/decision_tree.json",
+      "validation_macro_f1": 0.9584454942733328
+    },
+    {
+      "model": "logistic_regression",
+      "artifact": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/models/logistic_regression.joblib",
+      "metadata": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/artifacts/metadata/logistic_regression.json",
+      "validation_macro_f1": 0.9213018810526625
+    }
+  ],
+  "excluded": "linear_svm"
+}

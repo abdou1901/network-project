@@ -1,0 +1,17 @@
+{
+  "experiment": "BIM",
+  "implementations": [
+    "logistic_regression",
+    "multilayer_perceptron"
+  ],
+  "threat_model": "WHITE-BOX",
+  "compatible_targets": [
+    "logistic_regression",
+    "multilayer_perceptron"
+  ],
+  "target_files": [
+    "models/logistic_regression.joblib",
+    "models/multilayer_perceptron.joblib"
+  ],
+  "random_seed": 42
+}

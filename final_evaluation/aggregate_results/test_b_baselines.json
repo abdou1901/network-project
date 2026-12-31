@@ -1,0 +1,102 @@
+[
+  {
+    "model": "xgboost",
+    "accuracy": 0.8997730150220712,
+    "precision": 0.9884801474541126,
+    "recall": 0.8627976739119505,
+    "f1": 0.9213726455192162,
+    "macro_f1": 0.8915920110292229,
+    "false_positive_rate": 0.02142857142857143,
+    "false_negative_rate": 0.13720232608804947,
+    "confusion_matrix": [
+      [
+        27400,
+        600
+      ],
+      [
+        8187,
+        51484
+      ]
+    ]
+  },
+  {
+    "model": "random_forest",
+    "accuracy": 0.9006512986050119,
+    "precision": 0.9886095610654088,
+    "recall": 0.8639875316317809,
+    "f1": 0.9221069576104454,
+    "macro_f1": 0.8924945543381089,
+    "false_positive_rate": 0.021214285714285713,
+    "false_negative_rate": 0.13601246836821906,
+    "confusion_matrix": [
+      [
+        27406,
+        594
+      ],
+      [
+        8116,
+        51555
+      ]
+    ]
+  },
+  {
+    "model": "multilayer_perceptron",
+    "accuracy": 0.8988605125982366,
+    "precision": 0.9831482045039561,
+    "recall": 0.8662499371554021,
+    "f1": 0.9210045702780475,
+    "macro_f1": 0.8902352275274856,
+    "false_positive_rate": 0.031642857142857146,
+    "false_negative_rate": 0.13375006284459787,
+    "confusion_matrix": [
+      [
+        27114,
+        886
+      ],
+      [
+        7981,
+        51690
+      ]
+    ]
+  },
+  {
+    "model": "decision_tree",
+    "accuracy": 0.8893476748297613,
+    "precision": 0.9882171330311084,
+    "recall": 0.8475306262673661,
+    "f1": 0.9124829720245022,
+    "macro_f1": 0.8810341055951645,
+    "false_positive_rate": 0.021535714285714287,
+    "false_negative_rate": 0.15246937373263394,
+    "confusion_matrix": [
+      [
+        27397,
+        603
+      ],
+      [
+        9098,
+        50573
+      ]
+    ]
+  },
+  {
+    "model": "logistic_regression",
+    "accuracy": 0.8617901016299575,
+    "precision": 0.9834099133899891,
+    "recall": 0.8106115198337551,
+    "f1": 0.8886888303003022,
+    "macro_f1": 0.8532185972964998,
+    "false_positive_rate": 0.029142857142857144,
+    "false_negative_rate": 0.1893884801662449,
+    "confusion_matrix": [
+      [
+        27184,
+        816
+      ],
+      [
+        11301,
+        48370
+      ]
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "whitebox_rows": 80,
+  "surrogate_rows": 10,
+  "feature_corruption_rows": 25
+}

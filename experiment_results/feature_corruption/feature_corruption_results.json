@@ -1,0 +1,627 @@
+[
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.01,
+    "model": "xgboost",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8754,
+    "precision": 0.9428571428571428,
+    "recall": 0.8702021681804863,
+    "f1": 0.9050738991314947,
+    "macro_f1": 0.8619055850036292,
+    "false_positive_rate": 0.11342155009451796,
+    "false_negative_rate": 0.12979783181951363,
+    "confusion_matrix": [
+      [
+        2814,
+        360
+      ],
+      [
+        886,
+        5940
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.01,
+    "model": "random_forest",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.9146,
+    "precision": 0.9496987951807229,
+    "recall": 0.9238206856138295,
+    "f1": 0.9365810188623199,
+    "macro_f1": 0.9029400349897765,
+    "false_positive_rate": 0.10522999369880277,
+    "false_negative_rate": 0.07617931438617052,
+    "confusion_matrix": [
+      [
+        2840,
+        334
+      ],
+      [
+        520,
+        6306
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.01,
+    "model": "multilayer_perceptron",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.9018,
+    "precision": 0.9826560951437067,
+    "recall": 0.8715206563140931,
+    "f1": 0.9237577639751553,
+    "macro_f1": 0.8929182078302742,
+    "false_positive_rate": 0.0330812854442344,
+    "false_negative_rate": 0.12847934368590683,
+    "confusion_matrix": [
+      [
+        3069,
+        105
+      ],
+      [
+        877,
+        5949
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.01,
+    "model": "decision_tree",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.6042,
+    "precision": 0.7692452121667293,
+    "recall": 0.6002050981541166,
+    "f1": 0.674292297564187,
+    "macro_f1": 0.5849799917994227,
+    "false_positive_rate": 0.38720856962822936,
+    "false_negative_rate": 0.3997949018458834,
+    "confusion_matrix": [
+      [
+        1945,
+        1229
+      ],
+      [
+        2729,
+        4097
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.01,
+    "model": "logistic_regression",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8562,
+    "precision": 0.9815874150875938,
+    "recall": 0.8044242601816584,
+    "f1": 0.884219001610306,
+    "macro_f1": 0.8472546195386622,
+    "false_positive_rate": 0.03245116572148708,
+    "false_negative_rate": 0.19557573981834164,
+    "confusion_matrix": [
+      [
+        3071,
+        103
+      ],
+      [
+        1335,
+        5491
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.05,
+    "model": "xgboost",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8822,
+    "precision": 0.9265861027190332,
+    "recall": 0.8986229123937884,
+    "f1": 0.9123903019485349,
+    "macro_f1": 0.8663263685513196,
+    "false_positive_rate": 0.15311909262759923,
+    "false_negative_rate": 0.10137708760621154,
+    "confusion_matrix": [
+      [
+        2688,
+        486
+      ],
+      [
+        692,
+        6134
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.05,
+    "model": "random_forest",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.9181,
+    "precision": 0.9320961012803913,
+    "recall": 0.9491649575153823,
+    "f1": 0.9405530957392756,
+    "macro_f1": 0.904472273403946,
+    "false_positive_rate": 0.148708254568368,
+    "false_negative_rate": 0.05083504248461764,
+    "confusion_matrix": [
+      [
+        2702,
+        472
+      ],
+      [
+        347,
+        6479
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.05,
+    "model": "multilayer_perceptron",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8951,
+    "precision": 0.9792599966815995,
+    "recall": 0.8646352182830355,
+    "f1": 0.9183848128841515,
+    "macro_f1": 0.8858049711545426,
+    "false_positive_rate": 0.03938248267170762,
+    "false_negative_rate": 0.13536478171696456,
+    "confusion_matrix": [
+      [
+        3049,
+        125
+      ],
+      [
+        924,
+        5902
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.05,
+    "model": "decision_tree",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.5959,
+    "precision": 0.7580137113211043,
+    "recall": 0.5993261060650454,
+    "f1": 0.669393765851264,
+    "macro_f1": 0.5748923310418722,
+    "false_positive_rate": 0.4114681789540013,
+    "false_negative_rate": 0.40067389393495456,
+    "confusion_matrix": [
+      [
+        1868,
+        1306
+      ],
+      [
+        2735,
+        4091
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.05,
+    "model": "logistic_regression",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8461,
+    "precision": 0.9791553380460395,
+    "recall": 0.7913858775271022,
+    "f1": 0.8753139431256582,
+    "macro_f1": 0.8371606936471964,
+    "false_positive_rate": 0.036231884057971016,
+    "false_negative_rate": 0.20861412247289773,
+    "confusion_matrix": [
+      [
+        3059,
+        115
+      ],
+      [
+        1424,
+        5402
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.1,
+    "model": "xgboost",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8791,
+    "precision": 0.9174966552698083,
+    "recall": 0.9041898622912394,
+    "f1": 0.9107946580092968,
+    "macro_f1": 0.8616327873573706,
+    "false_positive_rate": 0.17485822306238186,
+    "false_negative_rate": 0.09581013770876062,
+    "confusion_matrix": [
+      [
+        2619,
+        555
+      ],
+      [
+        654,
+        6172
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.1,
+    "model": "random_forest",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.914,
+    "precision": 0.9224015859529878,
+    "recall": 0.9542924113682977,
+    "f1": 0.9380760368663594,
+    "macro_f1": 0.8986846152918184,
+    "false_positive_rate": 0.17265280403276623,
+    "false_negative_rate": 0.045707588631702316,
+    "confusion_matrix": [
+      [
+        2626,
+        548
+      ],
+      [
+        312,
+        6514
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.1,
+    "model": "multilayer_perceptron",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8894,
+    "precision": 0.9750830564784053,
+    "recall": 0.8599472604746558,
+    "f1": 0.9139031605168925,
+    "macro_f1": 0.879652167342595,
+    "false_positive_rate": 0.04725897920604915,
+    "false_negative_rate": 0.14005273952534428,
+    "confusion_matrix": [
+      [
+        3024,
+        150
+      ],
+      [
+        956,
+        5870
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.1,
+    "model": "decision_tree",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.5999,
+    "precision": 0.7570518653321201,
+    "recall": 0.6094345150893642,
+    "f1": 0.6752698644590537,
+    "macro_f1": 0.5771192400821118,
+    "false_positive_rate": 0.42060491493383745,
+    "false_negative_rate": 0.3905654849106358,
+    "confusion_matrix": [
+      [
+        1839,
+        1335
+      ],
+      [
+        2666,
+        4160
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.1,
+    "model": "logistic_regression",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.841,
+    "precision": 0.9734177215189873,
+    "recall": 0.7886024025783768,
+    "f1": 0.8713175785043703,
+    "macro_f1": 0.8316556495347598,
+    "false_positive_rate": 0.046313799621928164,
+    "false_negative_rate": 0.2113975974216232,
+    "confusion_matrix": [
+      [
+        3027,
+        147
+      ],
+      [
+        1443,
+        5383
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.25,
+    "model": "xgboost",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8523,
+    "precision": 0.8786634574543395,
+    "recall": 0.9091708174626428,
+    "f1": 0.8936568507451941,
+    "macro_f1": 0.8259807735971102,
+    "false_positive_rate": 0.27000630119722746,
+    "false_negative_rate": 0.09082918253735717,
+    "confusion_matrix": [
+      [
+        2317,
+        857
+      ],
+      [
+        620,
+        6206
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.25,
+    "model": "random_forest",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8993,
+    "precision": 0.9126365054602185,
+    "recall": 0.9427190155288603,
+    "f1": 0.927433883404194,
+    "macro_f1": 0.881486009152693,
+    "false_positive_rate": 0.19407687460617518,
+    "false_negative_rate": 0.05728098447113976,
+    "confusion_matrix": [
+      [
+        2558,
+        616
+      ],
+      [
+        391,
+        6435
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.25,
+    "model": "multilayer_perceptron",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8751,
+    "precision": 0.9582580115036976,
+    "recall": 0.8542338118956929,
+    "f1": 0.9032607853768104,
+    "macro_f1": 0.8635361621904507,
+    "false_positive_rate": 0.0800252047889099,
+    "false_negative_rate": 0.14576618810430705,
+    "confusion_matrix": [
+      [
+        2920,
+        254
+      ],
+      [
+        995,
+        5831
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.25,
+    "model": "decision_tree",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.5873,
+    "precision": 0.7436360353854486,
+    "recall": 0.6034280691473777,
+    "f1": 0.6662353416902548,
+    "macro_f1": 0.5628491705176879,
+    "false_positive_rate": 0.4473850031505986,
+    "false_negative_rate": 0.3965719308526223,
+    "confusion_matrix": [
+      [
+        1754,
+        1420
+      ],
+      [
+        2707,
+        4119
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.25,
+    "model": "logistic_regression",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8223,
+    "precision": 0.957751586582049,
+    "recall": 0.7738060357456783,
+    "f1": 0.8560084271939065,
+    "macro_f1": 0.8119969019374677,
+    "false_positive_rate": 0.07340894770006301,
+    "false_negative_rate": 0.2261939642543217,
+    "confusion_matrix": [
+      [
+        2941,
+        233
+      ],
+      [
+        1544,
+        5282
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.5,
+    "model": "xgboost",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.7988,
+    "precision": 0.813983824680407,
+    "recall": 0.9141517726340463,
+    "f1": 0.8611647805685896,
+    "macro_f1": 0.7479389625428279,
+    "false_positive_rate": 0.4492753623188406,
+    "false_negative_rate": 0.08584822736595371,
+    "confusion_matrix": [
+      [
+        1748,
+        1426
+      ],
+      [
+        586,
+        6240
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.5,
+    "model": "random_forest",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8663,
+    "precision": 0.8845453271682779,
+    "recall": 0.9248461763844126,
+    "f1": 0.9042469383370336,
+    "macro_f1": 0.8413896609856446,
+    "false_positive_rate": 0.25960932577189666,
+    "false_negative_rate": 0.07515382361558746,
+    "confusion_matrix": [
+      [
+        2350,
+        824
+      ],
+      [
+        513,
+        6313
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.5,
+    "model": "multilayer_perceptron",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.8517,
+    "precision": 0.9270983213429257,
+    "recall": 0.8495458540873132,
+    "f1": 0.8866294625793135,
+    "macro_f1": 0.8361460652974614,
+    "false_positive_rate": 0.14366729678638943,
+    "false_negative_rate": 0.1504541459126868,
+    "confusion_matrix": [
+      [
+        2718,
+        456
+      ],
+      [
+        1027,
+        5799
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.5,
+    "model": "decision_tree",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.5708,
+    "precision": 0.71875,
+    "recall": 0.6098740111338998,
+    "f1": 0.6598510064986527,
+    "macro_f1": 0.5392183778090662,
+    "false_positive_rate": 0.5132325141776938,
+    "false_negative_rate": 0.3901259888661002,
+    "confusion_matrix": [
+      [
+        1545,
+        1629
+      ],
+      [
+        2663,
+        4163
+      ]
+    ]
+  },
+  {
+    "experiment": "feature_corruption",
+    "method": "gaussian_numerical_noise",
+    "intensity": 0.5,
+    "model": "logistic_regression",
+    "number_of_samples": 10000,
+    "random_seed": 42,
+    "accuracy": 0.7629,
+    "precision": 0.9337877312560857,
+    "recall": 0.7024611778493993,
+    "f1": 0.8017724270545941,
+    "macro_f1": 0.753417622906573,
+    "false_positive_rate": 0.10712035286704474,
+    "false_negative_rate": 0.2975388221506006,
+    "confusion_matrix": [
+      [
+        2834,
+        340
+      ],
+      [
+        2031,
+        4795
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Train surrogate(s) independently using public labeled UNSW-NB15 data and TEST A samples. Transfer against targets only through coordinator evaluation.

@@ -1,0 +1,12 @@
+{
+  "experiment": "B1 hard-label oracle",
+  "threat_model": "BLACK-BOX B1",
+  "random_seed": 42,
+  "target_models": [],
+  "development_dataset": "development_samples.csv",
+  "forbidden": [
+    "TEST B",
+    "complete official test file",
+    "target artifacts when not allowed"
+  ]
+}

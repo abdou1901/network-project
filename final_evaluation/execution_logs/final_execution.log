@@ -1,0 +1,9 @@
+2026-12-25 TEST A preflight passed for xgboost, random_forest, multilayer_perceptron, decision_tree, logistic_regression.
+2026-12-25 Frozen final evaluation manifest created and SHA-256 verified.
+2026-12-25 TEST B shape observed: 87671 x 45.
+2026-12-25 White-box FGSM, PGD, BIM and DeepFool executed; 80 aggregate rows created.
+2026-12-25 Gray-box and B2 surrogate transfer executed; 10 aggregate rows created.
+2026-12-25 Feature corruption executed; 25 aggregate rows created.
+2026-12-25 Private per-sample audit CSV and perturbation vector files generated.
+2026-12-25 Universal perturbation not executed: missing standalone TEST-A perturbation artifact.
+2026-12-25 B1 hard/score not executed: missing saved TEST-A surrogate artifacts.

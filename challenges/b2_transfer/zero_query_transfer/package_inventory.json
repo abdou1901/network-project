@@ -1,0 +1,17 @@
+{
+  "zip": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/challenge_zips/zero_query_transfer.zip",
+  "contents": [
+    "README.md",
+    "development_samples.csv",
+    "evaluation.py",
+    "experiment_config.json",
+    "feature_schema.json",
+    "methodology_template.md",
+    "metrics.py",
+    "package_inventory.json",
+    "requirements.txt",
+    "results_template.csv",
+    "starter.py",
+    "threat_model.txt"
+  ]
+}

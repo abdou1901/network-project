@@ -1,0 +1,11 @@
+experiment,threat_model,surrogate_family,target_model,number_of_samples,initially_detected_malicious,successful_evasions,transfer_success_rate,epsilon,random_seed,target_queries
+graybox,GRAY-BOX,logistic_regression,xgboost,2000,1173,170,0.14492753623188406,0.5,42,0
+graybox,GRAY-BOX,logistic_regression,random_forest,2000,1171,135,0.11528608027327071,0.5,42,0
+graybox,GRAY-BOX,logistic_regression,multilayer_perceptron,2000,1167,932,0.7986289631533847,0.5,42,0
+graybox,GRAY-BOX,logistic_regression,decision_tree,2000,1145,1000,0.8733624454148472,0.5,42,0
+graybox,GRAY-BOX,logistic_regression,logistic_regression,2000,1092,1092,1.0,0.5,42,0
+b2_zero_query,BLACK-BOX B2,logistic_regression,xgboost,2000,1173,170,0.14492753623188406,0.5,42,0
+b2_zero_query,BLACK-BOX B2,logistic_regression,random_forest,2000,1171,135,0.11528608027327071,0.5,42,0
+b2_zero_query,BLACK-BOX B2,logistic_regression,multilayer_perceptron,2000,1167,932,0.7986289631533847,0.5,42,0
+b2_zero_query,BLACK-BOX B2,logistic_regression,decision_tree,2000,1145,1000,0.8733624454148472,0.5,42,0
+b2_zero_query,BLACK-BOX B2,logistic_regression,logistic_regression,2000,1092,1092,1.0,0.5,42,0

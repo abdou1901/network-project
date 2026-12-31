@@ -1,0 +1,18 @@
+{
+  "experiment": "Feature corruption robustness",
+  "threat_model": "ROBUSTNESS",
+  "random_seed": 42,
+  "target_models": [
+    "xgboost",
+    "random_forest",
+    "multilayer_perceptron",
+    "decision_tree",
+    "logistic_regression"
+  ],
+  "development_dataset": "development_samples.csv",
+  "forbidden": [
+    "TEST B",
+    "complete official test file",
+    "target artifacts when not allowed"
+  ]
+}

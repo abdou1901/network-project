@@ -1,0 +1,4 @@
+experiment,threat_model,oracle_mode,target_model,query_budget,unique_queried_samples,surrogate_agreement,number_of_samples,initially_detected_malicious,successful_evasions,transfer_success_rate,epsilon,random_seed
+b1_hard,BLACK-BOX B1,hard,logistic_regression,500,500,0.964,2000,1092,1091,0.9990842490842491,0.5,42
+b1_hard,BLACK-BOX B1,hard,logistic_regression,1000,1000,0.965,2000,1092,1091,0.9990842490842491,0.5,42
+b1_hard,BLACK-BOX B1,hard,logistic_regression,2000,2000,0.9575,2000,1092,1091,0.9990842490842491,0.5,42

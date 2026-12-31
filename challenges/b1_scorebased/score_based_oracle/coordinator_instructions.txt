@@ -1,0 +1,1 @@
+Coordinator: run scripts/run_oracle.py --target <selected-model.joblib> --mode score --budget 10000. Participant connects to the documented local URL.

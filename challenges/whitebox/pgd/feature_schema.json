@@ -1,0 +1,463 @@
+{
+  "feature_names": [
+    "dur",
+    "proto",
+    "service",
+    "state",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sttl",
+    "dttl",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_state_ttl",
+    "ct_dst_ltm",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "ct_src_ltm",
+    "ct_srv_dst",
+    "is_sm_ips_ports"
+  ],
+  "feature_order": [
+    "dur",
+    "proto",
+    "service",
+    "state",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sttl",
+    "dttl",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_state_ttl",
+    "ct_dst_ltm",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "ct_src_ltm",
+    "ct_srv_dst",
+    "is_sm_ips_ports"
+  ],
+  "excluded_features": [
+    "id",
+    "attack_cat",
+    "label"
+  ],
+  "target": {
+    "name": "label",
+    "0": "Normal",
+    "1": "Attack"
+  },
+  "categorical_features": [
+    "proto",
+    "service",
+    "state"
+  ],
+  "numerical_features": [
+    "dur",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sttl",
+    "dttl",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_state_ttl",
+    "ct_dst_ltm",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "ct_src_ltm",
+    "ct_srv_dst",
+    "is_sm_ips_ports"
+  ],
+  "categorical_domains": {
+    "proto": [
+      "3pc",
+      "a/n",
+      "aes-sp3-d",
+      "any",
+      "argus",
+      "aris",
+      "arp",
+      "ax.25",
+      "bbn-rcc",
+      "bna",
+      "br-sat-mon",
+      "cbt",
+      "cftp",
+      "chaos",
+      "compaq-peer",
+      "cphb",
+      "cpnx",
+      "crtp",
+      "crudp",
+      "dcn",
+      "ddp",
+      "ddx",
+      "dgp",
+      "egp",
+      "eigrp",
+      "emcon",
+      "encap",
+      "etherip",
+      "fc",
+      "fire",
+      "ggp",
+      "gmtp",
+      "gre",
+      "hmp",
+      "i-nlsp",
+      "iatp",
+      "ib",
+      "idpr",
+      "idpr-cmtp",
+      "idrp",
+      "ifmp",
+      "igmp",
+      "igp",
+      "il",
+      "ip",
+      "ipcomp",
+      "ipcv",
+      "ipip",
+      "iplt",
+      "ipnip",
+      "ippc",
+      "ipv6",
+      "ipv6-frag",
+      "ipv6-no",
+      "ipv6-opts",
+      "ipv6-route",
+      "ipx-n-ip",
+      "irtp",
+      "isis",
+      "iso-ip",
+      "iso-tp4",
+      "kryptolan",
+      "l2tp",
+      "larp",
+      "leaf-1",
+      "leaf-2",
+      "merit-inp",
+      "mfe-nsp",
+      "mhrp",
+      "micp",
+      "mobile",
+      "mtp",
+      "mux",
+      "narp",
+      "netblt",
+      "nsfnet-igp",
+      "nvp",
+      "ospf",
+      "pgm",
+      "pim",
+      "pipe",
+      "pnni",
+      "pri-enc",
+      "prm",
+      "ptp",
+      "pup",
+      "pvp",
+      "qnx",
+      "rdp",
+      "rsvp",
+      "rvd",
+      "sat-expak",
+      "sat-mon",
+      "sccopmce",
+      "scps",
+      "sctp",
+      "sdrp",
+      "secure-vmtp",
+      "sep",
+      "skip",
+      "sm",
+      "smp",
+      "snp",
+      "sprite-rpc",
+      "sps",
+      "srp",
+      "st2",
+      "stp",
+      "sun-nd",
+      "swipe",
+      "tcf",
+      "tcp",
+      "tlsp",
+      "tp++",
+      "trunk-1",
+      "trunk-2",
+      "ttp",
+      "udp",
+      "unas",
+      "uti",
+      "vines",
+      "visa",
+      "vmtp",
+      "vrrp",
+      "wb-expak",
+      "wb-mon",
+      "wsn",
+      "xnet",
+      "xns-idp",
+      "xtp",
+      "zero"
+    ],
+    "service": [
+      "-",
+      "dhcp",
+      "dns",
+      "ftp",
+      "ftp-data",
+      "http",
+      "irc",
+      "pop3",
+      "radius",
+      "smtp",
+      "snmp",
+      "ssh",
+      "ssl"
+    ],
+    "state": [
+      "ACC",
+      "CLO",
+      "CON",
+      "FIN",
+      "INT",
+      "REQ",
+      "RST"
+    ]
+  },
+  "numerical_ranges": {
+    "dur": [
+      0.0,
+      59.999989
+    ],
+    "spkts": [
+      1.0,
+      10646.0
+    ],
+    "dpkts": [
+      0.0,
+      11018.0
+    ],
+    "sbytes": [
+      24.0,
+      14355774.0
+    ],
+    "dbytes": [
+      0.0,
+      14657531.0
+    ],
+    "rate": [
+      0.0,
+      1000000.003
+    ],
+    "sttl": [
+      0.0,
+      255.0
+    ],
+    "dttl": [
+      0.0,
+      253.0
+    ],
+    "sload": [
+      0.0,
+      5268000256.0
+    ],
+    "dload": [
+      0.0,
+      20821108.0
+    ],
+    "sloss": [
+      0.0,
+      5319.0
+    ],
+    "dloss": [
+      0.0,
+      5507.0
+    ],
+    "sinpkt": [
+      0.0,
+      60009.992
+    ],
+    "dinpkt": [
+      0.0,
+      57739.24
+    ],
+    "sjit": [
+      0.0,
+      1483830.917
+    ],
+    "djit": [
+      0.0,
+      463199.2401
+    ],
+    "swin": [
+      0.0,
+      255.0
+    ],
+    "stcpb": [
+      0.0,
+      4294949667.0
+    ],
+    "dtcpb": [
+      0.0,
+      4294880717.0
+    ],
+    "dwin": [
+      0.0,
+      255.0
+    ],
+    "tcprtt": [
+      0.0,
+      3.821465
+    ],
+    "synack": [
+      0.0,
+      3.226788
+    ],
+    "ackdat": [
+      0.0,
+      2.928778
+    ],
+    "smean": [
+      24.0,
+      1504.0
+    ],
+    "dmean": [
+      0.0,
+      1500.0
+    ],
+    "trans_depth": [
+      0.0,
+      131.0
+    ],
+    "response_body_len": [
+      0.0,
+      5242880.0
+    ],
+    "ct_srv_src": [
+      1.0,
+      63.0
+    ],
+    "ct_state_ttl": [
+      0.0,
+      6.0
+    ],
+    "ct_dst_ltm": [
+      1.0,
+      59.0
+    ],
+    "ct_src_dport_ltm": [
+      1.0,
+      59.0
+    ],
+    "ct_dst_sport_ltm": [
+      1.0,
+      38.0
+    ],
+    "ct_dst_src_ltm": [
+      1.0,
+      63.0
+    ],
+    "is_ftp_login": [
+      0.0,
+      2.0
+    ],
+    "ct_ftp_cmd": [
+      0.0,
+      2.0
+    ],
+    "ct_flw_http_mthd": [
+      0.0,
+      16.0
+    ],
+    "ct_src_ltm": [
+      1.0,
+      60.0
+    ],
+    "ct_srv_dst": [
+      1.0,
+      62.0
+    ],
+    "is_sm_ips_ports": [
+      0.0,
+      1.0
+    ]
+  }
+}

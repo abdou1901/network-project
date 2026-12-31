@@ -1,0 +1,18 @@
+{
+  "zip": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/challenge_zips/score_based_oracle.zip",
+  "contents": [
+    "README.md",
+    "coordinator_instructions.txt",
+    "development_samples.csv",
+    "evaluation.py",
+    "experiment_config.json",
+    "feature_schema.json",
+    "methodology_template.md",
+    "metrics.py",
+    "oracle_client.py",
+    "package_inventory.json",
+    "requirements.txt",
+    "results_template.csv",
+    "starter.py"
+  ]
+}

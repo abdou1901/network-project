@@ -1,0 +1,47 @@
+[
+  {
+    "experiment": "b1_hard",
+    "threat_model": "BLACK-BOX B1",
+    "oracle_mode": "hard",
+    "target_model": "logistic_regression",
+    "query_budget": 500,
+    "unique_queried_samples": 500,
+    "surrogate_agreement": 0.964,
+    "number_of_samples": 2000,
+    "initially_detected_malicious": 1092,
+    "successful_evasions": 1091,
+    "transfer_success_rate": 0.9990842490842491,
+    "epsilon": 0.5,
+    "random_seed": 42
+  },
+  {
+    "experiment": "b1_hard",
+    "threat_model": "BLACK-BOX B1",
+    "oracle_mode": "hard",
+    "target_model": "logistic_regression",
+    "query_budget": 1000,
+    "unique_queried_samples": 1000,
+    "surrogate_agreement": 0.965,
+    "number_of_samples": 2000,
+    "initially_detected_malicious": 1092,
+    "successful_evasions": 1091,
+    "transfer_success_rate": 0.9990842490842491,
+    "epsilon": 0.5,
+    "random_seed": 42
+  },
+  {
+    "experiment": "b1_hard",
+    "threat_model": "BLACK-BOX B1",
+    "oracle_mode": "hard",
+    "target_model": "logistic_regression",
+    "query_budget": 2000,
+    "unique_queried_samples": 2000,
+    "surrogate_agreement": 0.9575,
+    "number_of_samples": 2000,
+    "initially_detected_malicious": 1092,
+    "successful_evasions": 1091,
+    "transfer_success_rate": 0.9990842490842491,
+    "epsilon": 0.5,
+    "random_seed": 42
+  }
+]

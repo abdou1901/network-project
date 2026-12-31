@@ -1,0 +1,39 @@
+experiment,model,compatibility,threat_model
+FGSM,logistic_regression,Supported,WHITE-BOX
+FGSM,multilayer_perceptron,Supported,WHITE-BOX
+PGD,logistic_regression,Supported,WHITE-BOX
+PGD,multilayer_perceptron,Supported,WHITE-BOX
+BIM,logistic_regression,Supported,WHITE-BOX
+BIM,multilayer_perceptron,Supported,WHITE-BOX
+DeepFool,logistic_regression,Supported,WHITE-BOX
+DeepFool,multilayer_perceptron,Supported,WHITE-BOX
+Universal perturbation,logistic_regression,Supported,WHITE-BOX
+Universal perturbation,multilayer_perceptron,Supported,WHITE-BOX
+Gray-box surrogate transfer,xgboost,Supported,GRAY-BOX
+B1 hard-label,xgboost,Supported through coordinator oracle,BLACK-BOX B1
+B1 score-based,xgboost,Supported through coordinator oracle,BLACK-BOX B1
+B2 zero-query transfer,xgboost,Supported for transfer evaluation,BLACK-BOX B2
+Feature corruption,xgboost,Supported robustness experiment,ROBUSTNESS
+Gray-box surrogate transfer,random_forest,Supported,GRAY-BOX
+B1 hard-label,random_forest,Supported through coordinator oracle,BLACK-BOX B1
+B1 score-based,random_forest,Supported through coordinator oracle,BLACK-BOX B1
+B2 zero-query transfer,random_forest,Supported for transfer evaluation,BLACK-BOX B2
+Feature corruption,random_forest,Supported robustness experiment,ROBUSTNESS
+Gray-box surrogate transfer,multilayer_perceptron,Supported,GRAY-BOX
+B1 hard-label,multilayer_perceptron,Supported through coordinator oracle,BLACK-BOX B1
+B1 score-based,multilayer_perceptron,Supported through coordinator oracle,BLACK-BOX B1
+B2 zero-query transfer,multilayer_perceptron,Supported for transfer evaluation,BLACK-BOX B2
+Feature corruption,multilayer_perceptron,Supported robustness experiment,ROBUSTNESS
+Gray-box surrogate transfer,decision_tree,Supported,GRAY-BOX
+B1 hard-label,decision_tree,Supported through coordinator oracle,BLACK-BOX B1
+B1 score-based,decision_tree,Supported through coordinator oracle,BLACK-BOX B1
+B2 zero-query transfer,decision_tree,Supported for transfer evaluation,BLACK-BOX B2
+Feature corruption,decision_tree,Supported robustness experiment,ROBUSTNESS
+Gray-box surrogate transfer,logistic_regression,Supported,GRAY-BOX
+B1 hard-label,logistic_regression,Supported through coordinator oracle,BLACK-BOX B1
+B1 score-based,logistic_regression,Supported through coordinator oracle,BLACK-BOX B1
+B2 zero-query transfer,logistic_regression,Supported for transfer evaluation,BLACK-BOX B2
+Feature corruption,logistic_regression,Supported robustness experiment,ROBUSTNESS
+Standard gradient-based attacks,decision_tree,Unsupported: non-differentiable / tree ensemble,WHITE-BOX
+Standard gradient-based attacks,random_forest,Unsupported: non-differentiable / tree ensemble,WHITE-BOX
+Standard gradient-based attacks,xgboost,Unsupported: non-differentiable / tree ensemble,WHITE-BOX

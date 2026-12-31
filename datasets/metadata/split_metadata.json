@@ -1,0 +1,62 @@
+{
+  "random_seed": 42,
+  "training_full": {
+    "rows": 82332,
+    "label_distribution": {
+      "0_normal": 37000,
+      "1_attack": 45332,
+      "total": 82332
+    }
+  },
+  "training_85": {
+    "rows": 69982,
+    "label_distribution": {
+      "0_normal": 31450,
+      "1_attack": 38532,
+      "total": 69982
+    }
+  },
+  "validation_15": {
+    "rows": 12350,
+    "label_distribution": {
+      "0_normal": 5550,
+      "1_attack": 6800,
+      "total": 12350
+    }
+  },
+  "test_a_team": {
+    "rows": 87670,
+    "label_distribution": {
+      "0_normal": 28000,
+      "1_attack": 59670,
+      "total": 87670
+    },
+    "allocation": "50%",
+    "path": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/data/team_test/test_a_team.csv"
+  },
+  "test_b_private": {
+    "rows": 87671,
+    "label_distribution": {
+      "0_normal": 28000,
+      "1_attack": 59671,
+      "total": 87671
+    },
+    "allocation": "50%",
+    "path": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/organizer/private_data/test_b_private.csv"
+  },
+  "complete_official_test": {
+    "rows": 175341,
+    "label_distribution": {
+      "0_normal": 56000,
+      "1_attack": 119341,
+      "total": 175341
+    },
+    "private_copy_path": "/home/amine/Desktop/Studies/CS Third Year/S1/Advanced Network Architecture/Project/data/original/UNSW_NB15_testing-set-original.csv"
+  },
+  "excluded_features": [
+    "id",
+    "attack_cat",
+    "label"
+  ],
+  "split_method": "stratified train_test_split"
+}

@@ -1,0 +1,84 @@
+{
+  "random_seed": 42,
+  "dataset": "TEST_B",
+  "dataset_path": "organizer/private_data/test_b_private.csv",
+  "target_models": [
+    "xgboost",
+    "random_forest",
+    "multilayer_perceptron",
+    "decision_tree",
+    "logistic_regression"
+  ],
+  "whitebox": {
+    "fgsm_eps": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "pgd_eps": [
+      0.25,
+      0.5
+    ],
+    "pgd_step_size": 0.05,
+    "pgd_iterations": 20,
+    "bim_eps": [
+      0.25,
+      0.5
+    ],
+    "bim_step_size": 0.05,
+    "bim_iterations": 20,
+    "deepfool_iterations": 30,
+    "deepfool_tolerance": "existing implementation tolerance 1e-4",
+    "fgsm_limit": 2000,
+    "pgd_bim_limit": 500,
+    "deepfool_limit": 200
+  },
+  "universal_perturbation": {
+    "status": "NOT EVALUATED",
+    "reason": "No standalone frozen TEST-A universal perturbation artifact exists; only per-sample vectors."
+  },
+  "graybox": {
+    "surrogate_artifact": "experiment_results/surrogate_artifacts/public_logistic_surrogate.joblib",
+    "epsilon": 0.5,
+    "training_source": "official public training file"
+  },
+  "b1_hardlabel": {
+    "status": "NOT EVALUATED",
+    "reason": "No saved TEST-A-trained hard-label surrogate artifacts for budgets 500/1000/2000.",
+    "query_budgets": [
+      500,
+      1000,
+      2000
+    ]
+  },
+  "b1_scorebased": {
+    "status": "NOT EVALUATED",
+    "reason": "No saved TEST-A-trained score-based surrogate artifacts for budgets 500/1000/2000.",
+    "query_budgets": [
+      500,
+      1000,
+      2000
+    ]
+  },
+  "b2": {
+    "surrogate_artifact": "experiment_results/surrogate_artifacts/public_logistic_surrogate.joblib",
+    "target_queries": 0
+  },
+  "feature_corruption": {
+    "intensities": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5
+    ],
+    "method": "gaussian numerical noise"
+  },
+  "preflight_loaded_models": [
+    "xgboost",
+    "random_forest",
+    "multilayer_perceptron",
+    "decision_tree",
+    "logistic_regression"
+  ]
+}
